@@ -6,33 +6,29 @@ This repository accompanies the paper *An Introduction to Machine Reinforcement 
 ## Behavior Allocation and Stimulus Control
 The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. The accompanying paper walks readers through the learning mechanisms introduced in these simulations.
 - [Simulation 1 - Behavior Allocation in a Bandit Problem](<Simulations/Simulation 1 - Behavior Allocation in a Bandit Problem.ipynb>)
-- [Simulation 2 - Stimulus Control in a Contextual Bandit](<Simulation 2 - Stimulus Control in a Contextual Bandit.ipynb>)
+- [Simulation 2 - Stimulus Control in a Contextual Bandit](<Simulations/Simulation 2 - Stimulus Control in a Contextual Bandit.ipynb>)
 
 
 ## Behavior Chains and Discounted Rewards
 The third simulation models a rat in a T-maze and moves from a contextual bandit to full Q-learning by introducing transitions between states, state values, and discounted future rewards. This simulation illustrates choice, behavior chains, conditioned reinforcement, and discounting. A supplementary T-maze simulation extends Q-learning with eligibility traces to model the effects of delayed reinforcement.
-- [Simulation 3 - Chains and Discounted Reward](<Simulation 3 - Chains and Discounted Reward.ipynb>)
-- [Simulation 6 - Eligibility Traces and Delayed Reinforcement](<Simulation 6 - Eligibility Traces and Delayed Reinforcement.ipynb>)
+- [Simulation 3 - Chains and Discounted Reward](<Simulations/Simulation 3 - Chains and Discounted Reward.ipynb>)
+- [Simulation 6 - Eligibility Traces and Delayed Reinforcement](<Simulations/Simulation 6 - Eligibility Traces and Delayed Reinforcement.ipynb>)
 
 
 ## Matching in Concurrent VI Schedules
 This simulation, inspired by Herrnstein's (1961) classic experiment, illustrates how matching under concurrent variable-interval (VI) schedules can emerge from a molecular learning process. The figure below shows the results of the simulation. Panel A shows a cumulative record from the final session under a concurrent VI 18 – VI 90 schedule. Solid and dashed lines show cumulative left- and right-key pecks, respectively. Diagonal ticks indicate reinforcer delivery. Panel B shows the proportion of left responses as a function of the proportion of left reinforcers for each concurrent-schedule condition, pooled over the final simulated sessions. The diagonal indicates perfect matching.
-- [Simulation 4 - Matching in Concurrent VI Schedules](<Simulation 4 - Matching in Concurrent VI Schedules.ipynb>)
+- [Simulation 4 - Matching in Concurrent VI Schedules](<Simulations/Simulation 4 - Matching in Concurrent VI Schedules.ipynb>)
 <img src="Figures/Figure07.png" width="700" alt="Matching in Concurrent VI Schedules">
 
-![Figure 7](<Figures/Figure07.png>)
-
-## Aversive Conditioning in A shuttle Box
-This simulation models a two-compartment shuttle box preparation analogous to those of Seligman and Maier (1967) and Solomon and Wynne (1953) and demonstrates how Q-learning can also model aversive conditioning. The figure below shows the mean latency to cross sides following light onset. Panel A shows one group of agents that received a baseline phase, an escape/avoidance phase in which shock was delivered during a designated shock period unless the agent had changed sides following light onset. Panel B shows a second group of agents that received a baseline phase, an escape/avoidance phase, a non-contingent shock phase, and a return to baseline. In both panels, the horizontal line indicates the latency at which shock onset occurred during escape/avoidance.
-- [Simulation 5 - Aversive Conditioning in a Shuttle Box](<Simulation 5 - Aversive Conditioning in a Shuttle Box.ipynb>)
-![Figure 8](<Figures/Figure08.png>)
-
+## Aversive Conditioning in a shuttle Box
+This simulation models a two-compartment shuttle box preparation analogous to those of Seligman and Maier (1967) and Solomon and Wynne (1953) and demonstrates how Q-learning can also model aversive conditioning. The figure below shows the mean latency to cross sides following light onset. Panel A shows one group of agents that received a baseline phase, an escape/avoidance phase in which shock was delivered during a designated shock period unless the agent had changed sides following light onset, and a return to baseline. Panel B shows a second group of agents that received a baseline phase, an escape/avoidance phase, a non-contingent shock phase, and a return to baseline. In both panels, the horizontal line indicates the latency at which shock onset occurred during escape/avoidance.
+- [Simulation 5 - Aversive Conditioning in a Shuttle Box](<Simulations/Simulation 5 - Aversive Conditioning in a Shuttle Box.ipynb>)
+<img src="Figures/Figure08.png" width="700" alt="Aversive Conditioning in a Shuttle Box">
 
 ## Function Approximation and Generalization
 This simulation models stimulus generalization using a procedure similar to those used by Guttman and Kalish (1956) and Hanson (1959), in which pigeon agents are trained to peck in the presence of a light of a particular wavelength and then tested across a range of wavelengths. The simulation introduces a simple form of function approximation, which allows action values to generalize across similar stimuli, and compares the ε-greedy policy used in the other simulations to a softmax policy. The figure below shows the results of the simulation. Panel A shows the average peck action values as a function of stimulus wavelength for both policies during the testing phase. Panel B shows the probability of pecking as a function of stimulus wavelength for both policies during the testing phase. In both panels, the vertical dotted lines indicate the training stimulus.
-- [Simulation 7 - Function Approximation and Generalization](<Simulation 7 - Function Approximation and Generalization.ipynb>)
-![Figure S3](<Figures/FigureS3.png>)
-
+- [Simulation 7 - Function Approximation and Generalization](<Simulations/Simulation 7 - Function Approximation and Generalization.ipynb>)
+<img src="Figures/FigureS3.png" width="700" alt="Function Approximation and Generalization">
 
 
 ## License
