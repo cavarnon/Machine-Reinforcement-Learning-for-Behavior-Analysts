@@ -1,78 +1,37 @@
 # An Introduction to Machine Reinforcement Learning for Behavior Analysts
 
-This repository accompanies the paper *An Introduction to Machine Reinforcement Learning for Behavior Analysts* and contains seven simulations implemented in Python as Jupyter notebooks. The simulations illustrate how machine reinforcement learning (MRL), particularly Q-learning and its extensions, can model behavioral phenomena familiar to behavior analysts. Simulations 1–5 are presented in the paper, and Simulations 6–7 provide supplementary demonstrations. These materials are intended to support learning, teaching, further research, and reproducibility. If you use these materials, please cite the associated paper: [Paper citation and DOI]. An archived version of this repository is available through Zenodo: [Zenodo concept DOI].
+This repository accompanies the paper *An Introduction to Machine Reinforcement Learning for Behavior Analysts* and contains seven simulations implemented in Python notebooks. The simulations illustrate how machine reinforcement learning, particularly Q-learning and its extensions, can model behavioral phenomena familiar to behavior analysts. These materials are intended to support learning, teaching, further research, and reproducibility. All simulations are available in the [simulations folder](<Simulations/>). High-resolution versions of all the figures are available in the [figures folder](<Figures/>)
 
-## Simulations
 
-<!-- Replace the illustrative figure filenames and folder paths below with the exact names of the high-resolution files in the repository. -->
+## Behavior Allocation and Stimulus Control
+The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. The accompanying paper walks readers through the learning mechanisms introduced in these simulations.
+[Simulation 1 - Behavior Allocation in a Bandit Problem](<Simulations/Simulation 1 - Behavior Allocation in a Bandit Problem.ipynb>)
+[link]
 
-### Simulation 1: Behavior Allocation in a Bandit Problem
 
-A pigeon agent chooses between two keys that deliver food with different probabilities. This simulation introduces action values, learning rates, and the exploration–exploitation problem, showing how behavior changes through experience with its consequences.
+## Behavior Chains and Discounted Rewards
+The third simulation models a rat in a T-maze and moves from a contextual bandit to full Q-learning by introducing transitions between states, state values, and discounted future rewards. This simulation illustrates choice, behavior chains, conditioned reinforcement, and discounting. A supplementary T-maze simulation extends Q-learning with eligibility traces to model the effects of delayed reinforcement.
+[link]
+[link]
 
-[View Jupyter notebook](Simulation%201%20-%20Behavior%20Allocation%20in%20a%20Bandit%20Problem.ipynb)
 
-![Figure 1](Figures/Figure%201.png)
+## Matching in Concurrent VI Schedules
+TThis simulation, inspired by Herrnstein's (1961) classic experiment, illustrates how matching under concurrent variable-interval (VI) schedules can emerge from a molecular learning process. The figure below shows the results of the simulation. Panel A shows a cumulative record from the final session under a concurrent VI 18 – VI 90 schedule. Solid and dashed lines show cumulative left- and right-key pecks, respectively. Diagonal ticks indicate reinforcer delivery. Panel B shows the proportion of left responses as a function of the proportion of left reinforcers for each concurrent-schedule condition, pooled over the final simulated sessions. The diagonal indicates perfect matching.
+[Link]
+<img src="Figures/Figure07.png" width="700" alt="Matching in Concurrent VI Schedules">
 
-### Simulation 2: Stimulus Control in a Contextual Bandit
+## Aversive Conditioning in A shuttle Box
+This simulation models a two-compartment shuttle box preparation analogous to those of Seligman and Maier (1967) and Solomon and Wynne (1953) and demonstrates how Q-learning can also model aversive conditioning. The figure below shows the mean latency to cross sides following light onset. Panel A shows one group of agents that received a baseline phase, an escape/avoidance phase in which shock was delivered during a designated shock period unless the agent had changed sides following light onset. Panel B shows a second group of agents that received a baseline phase, an escape/avoidance phase, a non-contingent shock phase, and a return to baseline. In both panels, the horizontal line indicates the latency at which shock onset occurred during escape/avoidance.
+[Link]
+![Figure 8](<Figures/Figure08.png>)
 
-A tone signals which of two keys is more likely to produce food. This simulation introduces state-dependent action values and demonstrates how differential reinforcement can establish stimulus control over responding.
 
-[View Jupyter notebook](Simulation%202%20-%20Stimulus%20Control%20in%20a%20Contextual%20Bandit.ipynb)
+## Function Approximation and Generalization
+This simulation models stimulus generalization using a procedure similar to those used by Guttman and Kalish (1956) and Hanson (1959), in which pigeon agents are trained to peck in the presence of a light of a particular wavelength and then tested across a range of wavelengths. The simulation introduces a simple form of function approximation, which allows action values to generalize across similar stimuli, and compares the ε-greedy policy used in the other simulations to a softmax policy. The figure below shows the results of the simulation. Panel A shows the average peck action values as a function of stimulus wavelength for both policies during the testing phase. Panel B shows the probability of pecking as a function of stimulus wavelength for both policies during the testing phase. In both panels, the vertical dotted lines indicate the training stimulus.
+[Link]
+[embeded figure]
 
-![Figure 2](Figures/Figure%202.png)
 
-### Simulation 3: Chains and Discounted Reward
-
-A rat agent learns to navigate a T-maze to obtain food. This simulation demonstrates how Q-learning assigns value to actions that lead to later rewards, how discounting affects the efficiency of behavior chains, and how it influences choice between smaller, sooner and larger, later rewards.
-
-[View Jupyter notebook](Simulation%203%20-%20Chains%20and%20Discounted%20Reward.ipynb)
-
-![Figure 3](Figures/Figure%203.png)
-
-![Figure 4](Figures/Figure%204.png)
-
-![Figure 5](Figures/Figure%205.png)
-
-![Figure 6](Figures/Figure%206.png)
-
-### Simulation 4: Matching in Concurrent VI Schedules
-
-A pigeon agent responds under concurrent variable-interval (VI) schedules based on those used by Herrnstein (1961). This simulation illustrates how patterns of response allocation resembling the matching law can emerge from learning at the level of individual responses.
-
-[View Jupyter notebook](Simulation%204%20-%20Matching%20in%20Concurrent%20VI%20Schedules.ipynb)
-
-![Figure 7](Figures/Figure%207.png)
-
-![Supplementary cumulative records](Figures/Supplemental%20Cumulative%20Records.png)
-
-![Supplementary action-value plots](Figures/Supplemental%20Action%20Value%20Plots.png)
-
-### Simulation 5: Aversive Conditioning in a Shuttle Box
-
-Agents learn to cross a shuttle box to escape or avoid simulated shock. This simulation illustrates the acquisition and persistence of avoidance behavior and explores how exposure to non-contingent shock can affect subsequent extinction.
-
-[View Jupyter notebook](Simulation%205%20-%20Aversive%20Conditioning%20in%20a%20Shuttle%20Box.ipynb)
-
-![Figure 8](Figures/Figure%208.png)
-
-### Simulation 6: Eligibility Traces and Delayed Reinforcement
-
-This supplementary simulation extends the T-maze task from Simulation 3 by introducing eligibility traces, which allow consequences to affect the values of earlier actions. Different trace decay values illustrate how this mechanism affects the propagation of reward value and the acquisition of efficient behavior chains.
-
-[View Jupyter notebook](Simulation%206%20-%20Eligibility%20Traces%20and%20Delayed%20Reinforcement.ipynb)
-
-![Figure S1](Figures/Figure%20S1.png)
-
-![Figure S2](Figures/Figure%20S2.png)
-
-### Simulation 7: Function Approximation and Generalization
-
-This supplementary simulation models stimulus generalization in a pigeon agent trained to peck in the presence of a particular wavelength of light. It uses function approximation to estimate action values for novel stimuli and compares how ε-greedy and softmax policies translate these values into responding.
-
-[View Jupyter notebook](Simulation%207%20-%20Function%20Approximation%20and%20Generalization.ipynb)
-
-![Figure S3](Figures/Figure%20S3.png)
 
 ## License
 
