@@ -20,7 +20,7 @@ This simulation, inspired by Herrnstein's (1961) classic experiment, illustrates
 - [Simulation 4 - Matching in Concurrent VI Schedules](<Simulations/Simulation 4 - Matching in Concurrent VI Schedules.ipynb>)
 <img src="Figures/Figure07.png" width="700" alt="Matching in Concurrent VI Schedules">
 
-## Aversive Conditioning in a shuttle Box
+## Aversive Conditioning in a Shuttle Box
 This simulation models a two-compartment shuttle box preparation analogous to those of Seligman and Maier (1967) and Solomon and Wynne (1953) and demonstrates how Q-learning can also model aversive conditioning. The figure below shows the mean latency to cross sides following light onset. Panel A shows one group of agents that received a baseline phase, an escape/avoidance phase in which shock was delivered during a designated shock period unless the agent had changed sides following light onset, and a return to baseline. Panel B shows a second group of agents that received a baseline phase, an escape/avoidance phase, a non-contingent shock phase, and a return to baseline. In both panels, the horizontal line indicates the latency at which shock onset occurred during escape/avoidance.
 - [Simulation 5 - Aversive Conditioning in a Shuttle Box](<Simulations/Simulation 5 - Aversive Conditioning in a Shuttle Box.ipynb>)
 <img src="Figures/Figure08.png" width="700" alt="Aversive Conditioning in a Shuttle Box">
