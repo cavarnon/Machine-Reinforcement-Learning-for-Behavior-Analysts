@@ -1,6 +1,6 @@
 # An Introduction to Machine Reinforcement Learning for Behavior Analysts
 
-This repository accompanies the paper *An Introduction to Machine Reinforcement Learning for Behavior Analysts* and contains seven simulations implemented in Python notebooks. The simulations illustrate how machine reinforcement learning, particularly Q-learning and its extensions, can model behavioral phenomena familiar to behavior analysts. These materials are intended to support learning, teaching, further research, and reproducibility. All simulations are available in the [simulations folder](<Simulations/>). High-resolution versions of all the figures are available in the [figures folder](<Figures/>).
+This repository accompanies the paper *An Introduction to Machine Reinforcement Learning for Behavior Analysts* and contains seven simulations implemented in Python notebooks. A preprint of the paper is available at [PsyArXiv](https://www.psyarxiv.org/preprint/4m9hw/v1). The simulations are discussed in the paper and illustrate how machine reinforcement learning, particularly Q-learning and its extensions, can model behavioral phenomena familiar to behavior analysts. These materials are intended to support learning, teaching, further research, and reproducibility. All simulations are available in the [simulations folder](<Simulations/>). High-resolution versions of all the figures are available in the [figures folder](<Figures/>).
 
 
 ## Behavior Allocation and Stimulus Control
@@ -14,6 +14,20 @@ The third simulation models a rat in a T-maze and moves from a contextual bandit
 - [Simulation 3 - Chains and Discounted Reward](<Simulations/Simulation 3 - Chains and Discounted Reward.ipynb>)
 - [Simulation 6 - Eligibility Traces and Delayed Reinforcement](<Simulations/Simulation 6 - Eligibility Traces and Delayed Reinforcement.ipynb>)
 
+
+The third simulation models a rat in a T-maze and moves from a contextual bandit to full Q-learning by introducing transitions between states, state values, and discounted future rewards. In Q-learning, the value of a state is given by its highest action value:
+
+$$
+V(s)=\max_a Q(s,a)
+$$
+
+Incorporating discounted future rewards into the learning rule produces the full Q-learning update:
+
+$$
+Q(s,a){t+1}=Q(s,a)t+\alpha\left(R{t+1}+\gamma V(s{t+1})-Q(s,a)_t\right)
+$$
+
+where $\gamma$ is the discount factor, which determines how strongly future rewards contribute to current action values. This simulation illustrates choice, behavior chains, conditioned reinforcement, and discounting. A supplementary T-maze simulation extends Q-learning with eligibility traces to model the effects of delayed reinforcement.
 
 ## Matching in Concurrent VI Schedules
 This simulation, inspired by Herrnstein's (1961) classic experiment, illustrates how matching under concurrent variable-interval (VI) schedules can emerge from a molecular learning process. The figure below shows the results of the simulation. Panel A shows a cumulative record from the final session under a concurrent VI 18 – VI 90 schedule. Solid and dashed lines show cumulative left- and right-key pecks, respectively. Diagonal ticks indicate reinforcer delivery. Panel B shows the proportion of left responses as a function of the proportion of left reinforcers for each concurrent-schedule condition, pooled over the final simulated sessions. The diagonal indicates perfect matching.
