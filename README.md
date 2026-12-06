@@ -3,10 +3,7 @@ This repository accompanies the paper *An Introduction to Machine Reinforcement 
 
 
 ## Behavior Allocation and Stimulus Control
-The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. Simple bandits update the value of each action using the following equation: $Q_{t+1}=Q_t+\alpha(R_{t+1}-Q_t)$ where $Q$ is the action value, $R$ is the obtained reward, and $\alpha$ is the learning rate. Like the Rescorla-Wagner model of classical conditioning, learning occurs when there is a discrepancy between expected and observed outcomes. Actions are selected using an ε-greedy policy, which typically selects the highest-valued action but selects randomly with a probability of ε. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. Action values are now specific to each state-action combination: $Q(s,a)_{t+1}=Q(s,a)_t+\alpha(R_{t+1}-Q(s,a)_t)$
-$$
-Q(s,a)_{t+1}=Q(s,a)_t+\alpha(R_{t+1}-Q(s,a)_t)
-$$
+The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. Simple bandits update the value of each action using the following equation: $Q_{t+1}=Q_t+\alpha(R_{t+1}-Q_t)$ where $Q$ is the action value, $R$ is the obtained reward, and $\alpha$ is the learning rate. Like the Rescorla-Wagner model of classical conditioning, learning occurs when there is a discrepancy between expected and observed outcomes. Actions are selected using an ε-greedy policy, which typically selects the highest-valued action but selects randomly with a probability of ε. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. Action values are now specific to each state-action combination: $Q(s,a){t+1}=Q(s,a)_t+\alpha(R_{t+1}-Q(s,a)t)$
 The accompanying paper walks readers through the learning mechanisms introduced in these simulations.
 - [Simulation 1 - Behavior Allocation in a Bandit Problem](<Simulations/Simulation 1 - Behavior Allocation in a Bandit Problem.ipynb>)
 - [Simulation 2 - Stimulus Control in a Contextual Bandit](<Simulations/Simulation 2 - Stimulus Control in a Contextual Bandit.ipynb>)
