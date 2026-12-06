@@ -7,7 +7,6 @@ This repository accompanies the paper *An Introduction to Machine Reinforcement 
 The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. Simple bandits update the value of each action using the following equation: $$Q_{t+1}=Q_t+\alpha(R_{t+1}-Q_t)$$
 where $Q$ is the action value, $R$ is the obtained reward, and $\alpha$ is the learning rate. Like the Rescorla-Wagner model of classical conditioning learning occurs when there is a discrepancy between expected and observed outcomes. Actions are selected using an ε-greedy policy, which typically selects the highest-valued action but selects randomly with a proablity of ε. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. Action values are now specific to each state-action combination:
 $$Q(s,a)_{t+1}=Q(s,a)t+\alpha(R{t+1}-Q(s,a)_t)$$
-
 The accompanying paper walks readers through the learning mechanisms introduced in these simulations.
 - [Simulation 1 - Behavior Allocation in a Bandit Problem](<Simulations/Simulation 1 - Behavior Allocation in a Bandit Problem.ipynb>)
 - [Simulation 2 - Stimulus Control in a Contextual Bandit](<Simulations/Simulation 2 - Stimulus Control in a Contextual Bandit.ipynb>)
@@ -17,17 +16,10 @@ The accompanying paper walks readers through the learning mechanisms introduced 
 The third simulation models a rat in a T-maze and moves from a contextual bandit to full Q-learning by introducing transitions between states, state values, and discounted future rewards. In Q-learning, the value of a state is given by its highest action value:
 $$V(s)=\max_a Q(s,a)$$. Incorporating discounted future rewards into the learning rule produces the full Q-learning update:
 $$Q(s,a){t+1}=Q(s,a)t+\alpha\left(R{t+1}+\gamma V(s{t+1})-Q(s,a)_t\right)$$
-where $\gamma$ is the discount factor, which determines how strongly future rewards contribute to current action values. This simulation illustrates choice, behavior chains, conditioned reinforcement, and discounting. A supplementary T-maze simulation extends Q-learning with eligibility traces to model the effects of delayed reinforcement.
-
+where $\gamma$ is the discount factor, which determines how strongly future rewards contribute to current action values. 
 This simulation illustrates choice, behavior chains, conditioned reinforcement, and discounting. A supplementary T-maze simulation extends Q-learning with eligibility traces to model the effects of delayed reinforcement.
 - [Simulation 3 - Chains and Discounted Reward](<Simulations/Simulation 3 - Chains and Discounted Reward.ipynb>)
 - [Simulation 6 - Eligibility Traces and Delayed Reinforcement](<Simulations/Simulation 6 - Eligibility Traces and Delayed Reinforcement.ipynb>)
-
-
-
-
-
-
 
 
 ## Matching in Concurrent VI Schedules
@@ -35,10 +27,12 @@ This simulation, inspired by Herrnstein's (1961) classic experiment, illustrates
 - [Simulation 4 - Matching in Concurrent VI Schedules](<Simulations/Simulation 4 - Matching in Concurrent VI Schedules.ipynb>)
 <img src="Figures/Figure07.png" width="700" alt="Matching in Concurrent VI Schedules">
 
+
 ## Aversive Conditioning in a Shuttle Box
 This simulation models a two-compartment shuttle box preparation analogous to those of Seligman and Maier (1967) and Solomon and Wynne (1953) and demonstrates how Q-learning can also model aversive conditioning. The figure below shows the mean latency to cross sides following light onset. Panel A shows one group of agents that received a baseline phase, an escape/avoidance phase in which shock was delivered during a designated shock period unless the agent had changed sides following light onset, and a return to baseline. Panel B shows a second group of agents that received a baseline phase, an escape/avoidance phase, a non-contingent shock phase, and a return to baseline. In both panels, the horizontal line indicates the latency at which shock onset occurred during escape/avoidance.
 - [Simulation 5 - Aversive Conditioning in a Shuttle Box](<Simulations/Simulation 5 - Aversive Conditioning in a Shuttle Box.ipynb>)
 <img src="Figures/Figure08.png" width="700" alt="Aversive Conditioning in a Shuttle Box">
+
 
 ## Function Approximation and Generalization
 This simulation models stimulus generalization using a procedure similar to those used by Guttman and Kalish (1956) and Hanson (1959), in which pigeon agents are trained to peck in the presence of a light of a particular wavelength and then tested across a range of wavelengths. The simulation introduces a simple form of function approximation, which allows action values to generalize across similar stimuli, and compares the ε-greedy policy used in the other simulations to a softmax policy. The figure below shows the results of the simulation. Panel A shows the average peck action values as a function of stimulus wavelength for both policies during the testing phase. Panel B shows the probability of pecking as a function of stimulus wavelength for both policies during the testing phase. In both panels, the vertical dotted lines indicate the training stimulus.
@@ -47,9 +41,8 @@ This simulation models stimulus generalization using a procedure similar to thos
 
 
 ## License
-
 The materials in this repository are made available under the [MIT License](LICENSE).
 
-## Intended Use
 
+## Intended Use
 These materials are shared to support human learning, teaching, scientific research, and reproducibility. The authors expressly request that these materials not be collected, incorporated into training datasets, or otherwise used to train generative AI systems.
