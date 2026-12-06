@@ -4,13 +4,8 @@ This repository accompanies the paper *An Introduction to Machine Reinforcement 
 
 
 ## Behavior Allocation and Stimulus Control
-The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. Action values are updated using the following learning rule:
-$$
-Q_{t+1}=Q_t+\alpha(R_{t+1}-Q_t)
-$$
-where $Q$ is the action value, $R$ is the obtained reward, and $\alpha$ is the learning rate, which scales the error between obtained and expected reward. Actions are selected using an ε-greedy policy, which favors the highest-valued action while allowing occasional random exploration.
-
-The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control.Action values are now specific to each state-action combination:
+The first simulation introduces action values, learning rates, and exploration through a simple bandit problem that models a pigeon pecking two keys in an operant chamber. Simple bandits update the value of each action using the following equation: $$Q_{t+1}=Q_t+\alpha(R_{t+1}-Q_t)$$
+where $Q$ is the action value, $R$ is the obtained reward, and $\alpha$ is the learning rate. Like the Rescorla-Wagner model of classical conditioning learning occurs when there is a discrepancy between expected and observed outcomes. Actions are selected using an ε-greedy policy, which typically selects the highest-valued action but selects randomly with a proablity of ε. The second simulation extends this to a contextual bandit by introducing antecedent stimuli, illustrating stimulus control. Action values are now specific to each state-action combination:
 $$Q(s,a)_{t+1}=Q(s,a)t+\alpha(R{t+1}-Q(s,a)_t)$$
 
 The accompanying paper walks readers through the learning mechanisms introduced in these simulations.
