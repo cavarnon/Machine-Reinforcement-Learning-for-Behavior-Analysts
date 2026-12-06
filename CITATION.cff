@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these materials in your research, please cite the accompanying paper."
+title: "An Introduction to Machine Reinforcement Learning for Behavior Analysts"
+type: software
+authors:
+  - family-names: Varnon
+    given-names: Christopher
+  - family-names: Silguero
+    given-names: Russell
+repository-code: "https://github.com/cavarnon/Machine-Reinforcement-Learning-for-Behavior-Analysts"
+license: MIT
+preferred-citation:
+  type: article
+  status: preprint
+  title: "An Introduction to Machine Reinforcement Learning for Behavior Analysts"
+  authors:
+    - family-names: Varnon
+      given-names: Christopher
+    - family-names: Silguero
+      given-names: Russell
+  year: 2026
+  doi: "10.31234/4m9hw"
+  url: "https://www.psyarxiv.org/preprint/4m9hw/v1"
